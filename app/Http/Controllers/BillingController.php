@@ -26,12 +26,6 @@ class BillingController extends Controller
             'p_sBillCycle' => $request->bill_cycle_code
         ];
         
-        // $bindings = [
-        //     'p_lCust_num'  => $request->user_id,
-        //     'p_sBillCycle' => $request->month_id
-        // ];
-        
-        
         // Fetch data from Oracle procedures
         $mainBillData = $this->oracle->fetchProcedure(
             'EMP.PKG_BILL_REPORT',
@@ -56,16 +50,13 @@ class BillingController extends Controller
             'GET_BILL_MESSAGE',
             $bindings
         );
-        
-        // $mainBill = (object) $mainBillData[0];
-        // $arrears  = (object) $areaData[0];
-        // $receipts = (object) $receiptData[0];
-        // $messages = (object) $messageData[0];
+
+        // dd($areaData);
 
         $html = view('pages.bill_print.a4_bill', [
             'mainBill' => (object) $mainBillData[0],
-            'arrears'  => (object) $areaData[0],
-            'receipts' => (object) $receiptData[0],
+            'arrears'  => $areaData,
+            'receipts' => $receiptData,
             'messages' => (object) $messageData[0],
         ])->render();
 

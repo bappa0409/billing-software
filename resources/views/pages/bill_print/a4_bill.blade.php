@@ -2,7 +2,7 @@
     .a4-page {
         font-family: 'Courier New', monospace;
         font-size: 12px;
-        width: 230mm;
+        width: 210mm;
         min-height: 297mm;
         background-color: white;
         padding: 6mm;
@@ -52,8 +52,9 @@
     .address-table,
     .summary-table,
     .billing-table,
+    .area-table,
     .payment-table {
-        margin-top: -1px;       /* ✅ seamless like one table */
+        margin-top: -1px; 
     }
 
     table, th, td { border: 1px solid black; }
@@ -69,6 +70,44 @@
     .highlight { background-color: #f5c3c3; }
     .note { font-size: 11px; }
     .align-left { text-align: left; padding-left: 6px; }
+    .align-right { text-align: right; padding-right: 6px; }
+
+    /* group of 4 rows without inner horizontal border */
+    .billing-table .group-row td,
+    .billing-table .group-row th {
+        border-top: none;
+        border-bottom: none;
+    }
+
+    /* keep top border of first row in the group */
+    .billing-table .group-row-first td,
+    .billing-table .group-row-first th {
+        border-top: 1px solid black;
+    }
+
+    /* keep bottom border of last row in the group */
+    .billing-table .group-row-last td,
+    .billing-table .group-row-last th {
+        border-bottom: 1px solid black;
+    }
+
+    /* NEW: GM footer table */
+    .gm-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        font-size: 11px;
+        border: none;
+    }
+    .gm-table td {
+        border: none;
+        padding: 2px 4px;
+    }
+    .gm-table .gm-center {
+        text-align: center;
+        font-weight: normal;
+        line-height: 1.4;
+    }
 
     /* Print */
     @media print {
@@ -203,10 +242,10 @@
 
         <table class="billing-table">
             <colgroup>
-                <col style="width:25%">
-                <col style="width:25%">
-                <col style="width:25%">
-                <col style="width:25%">
+                <col style="width:32%">
+                <col style="width:18%">
+                <col style="width:32%">
+                <col style="width:18%">
             </colgroup>
 
             <tr>
@@ -217,55 +256,171 @@
                 <th colspan="2">ARREAR</th>
             </tr>
             <tr>
-                <th class="align-left">CHARGE</th>
+                <th>CHARGE</th>
                 <th>AMOUNT (TAKA)</th>
-                <th class="align-left">OTHER CHARGES</th>
+                <th>OTHER CHARGES</th>
                 <th>AMOUNT (TAKA)</th>
+            </tr>
+
+
+            <tr class="group-row group-row-first">
+                <td>ENERGY CHARGE 33 KV</td>
+                <td class="align-right">{{ $mainBill->ENG_CHA_33KV ?? 0 }}</td>
+                <td class="align-right">Arr. Energy Charge</td>
+                <td class="align-right">{{ $arrears->PRIN_ARR ?? 0 }}</td>
+            </tr>
+            <tr class="group-row">
+                <td>132 KV</td>
+                <td class="align-right">{{ $mainBill->ENG_CHA_132KV ?? 0 }}</td>
+                <td class="align-right">Arr. PF Surcharge (from Dec'17)</td>
+                <td class="align-right">{{ $arrears->PFC_KWH_132 ?? 0 }}</td>
+            </tr>
+            <tr class="group-row">
+                <td>PF SURCHARGE 33 KV</td>
+                <td class="align-right">{{ $mainBill->ENG_CHA_33KV ?? 0 }}</td>
+                <td class="align-right">Arr. PFC Charge (Upto Nov'17)</td>
+                <td class="align-right">{{ $arrears->PRIN_ARR ?? 0 }}</td>
+            </tr>
+            <tr class="group-row group-row-last">
+                <td>132 KV</td>
+                <td class="align-right">{{ $mainBill->ENG_CHA_132KV ?? 0 }}</td>
+                <td class="align-right">ARR L.P.S</td>
+                <td class="align-right">{{ $arrears->LPS_ARR ?? 0 }}</td>
+            </tr>
+
+
+            <tr>
+                <td class="align-right">BILL MONTH TOTAL</td>
+                <td class="align-right">{{ $mainBill->ENG_CHA_132KV ?? 0 }}</td>
+                <td class="align-right">ARREAR TOTAL</td>
+                <td class="align-right">{{ $arrears->LPS_ARR ?? 0 }}</td>
             </tr>
             <tr>
-                <td class="align-left">ENERGY CHARGE 33 KV</td>
-                <td>{{ $mainBill->ENG_CHA_33KV ?? 0 }}</td>
-                <td class="align-left">Arr. Energy Charge</td>
-                <td>{{ $arrears->PRIN_ARR ?? 0 }}</td>
+                <td class="align-right">CURRENT MONTH AIT</td>
+                <td class="align-right">{{ $mainBill->ENG_CHA_132KV ?? 0 }}</td>
+                <td class="align-right">TOTAL BILLED AMOUNT</td>
+                <td class="align-right">{{ $arrears->LPS_ARR ?? 0 }}</td>
             </tr>
             <tr>
-                <td class="align-left">132 KV</td>
-                <td>{{ $mainBill->ENG_CHA_132KV ?? 0 }}</td>
-                <td class="align-left">ARR L.P.S</td>
-                <td>{{ $arrears->LPS_ARR ?? 0 }}</td>
+                <td class="align-right">NET BILL TOTAL</td>
+                <td class="align-right">{{ $mainBill->TOTALBILL ?? 0 }}</td>
+                <td class="align-right">AIT TOTAL</td>
+                <td class="align-right">{{ $arrears->TOTAL_ARR ?? 0 }}</td>
             </tr>
-            <tr class="highlight">
-                <td class="align-left">TOTAL BILLED AMOUNT</td>
-                <td>{{ $mainBill->TOTALBILL ?? 0 }}</td>
-                <td class="align-left">ARREAR TOTAL</td>
+            <tr>
+                <td class="align-left"></td>
+                <td></td>
+                <td class="align-left">NET AMOUNT TO BE PAID</td>
                 <td>{{ $arrears->TOTAL_ARR ?? 0 }}</td>
             </tr>
         </table>
 
         <table class="payment-table">
             <colgroup>
+                <col style="width:10%">
+                <col style="width:14%">
+                <col style="width:12%">
+                <col style="width:16%">
+                <col style="width:12%">
                 <col style="width:14%">
                 <col style="width:14%">
-                <col style="width:12%">
-                <col style="width:12%">
-                <col style="width:12%">
-                <col style="width:12%">
-                <col style="width:12%">
-                <col style="width:12%">
+                <col style="width:10%">
             </colgroup>
 
             <tr>
                 <td colspan="8" class="highlight-row">PAYMENT DETAILS</td>
             </tr>
             <tr>
-                <td class="no-wrap">{{ $receipts->RCPT_DATE ?? '' }}</td>
-                <td>{{ $receipts->ENERGY_CHRG ?? 0 }}</td>
-                <td>{{ $receipts->PFC_AMT ?? 0 }}</td>
-                <td>{{ $receipts->PFC_AMT1 ?? 0 }}</td>
-                <td>{{ $receipts->VAT_AMT ?? 0 }}</td>
-                <td>{{ $receipts->LPS_AMT ?? 0 }}</td>
-                <td>{{ $receipts->TOTAL_REC ?? 0 }}</td>
-                <td class="no-wrap">{{ $receipts->BILL_MONTH ?? '' }}</td>
+                <th>DATE</th>
+                <th>ENERGY CHARGE</th>
+                <th>PF<br> Surcharge</th>
+                <th>PF Surcharge<br>(Upto Nov'17)</th>
+                <th>AIT</th>
+                <th>L. P. SURCHARGE</th>
+                <th>TOTAL (TAKA)</th>
+                <th>REMARKS</th>
+            </tr>
+            @foreach ($receipts as $item)
+            <tr>
+                <td>{{ $item['RCPT_DATE'] ?? 'N/A' }}</td>
+                <td class="align-right">{{ $item['ENERGY_CHRG'] ?? '0.00' }}</td>
+                <td class="align-right">{{ $item['PFC_AMT1'] ?? '0' }}</td>
+                <td class="align-right">{{ $item['PFC_AMT'] ?? '0.00' }}</td>
+                <td class="align-right">{{ $item['VAT_AMT'] ?? '0' }}</td>
+                <td class="align-right">{{ $item['LPS_AMT'] ?? '0' }}</td>
+                <td class="align-right">{{ $item['TOTAL_REC'] ?? '0' }}</td>
+                <td class="align-right">{{ $item['BILL_MONTH'] ?? '0' }}</td>
+            </tr>
+            @endforeach
+        </table>
+
+        <!-- ARREAR DETAILS (AREA TABLE) -->
+        <table class="area-table">
+            <colgroup>
+                <col style="width:10%">
+                <col style="width:14%">
+                <col style="width:12%">
+                <col style="width:16%">
+                <col style="width:16%">
+                <col style="width:16%">
+                <col style="width:16%">
+            </colgroup>
+
+            <tr>
+                <td colspan="8" class="highlight-row">ARREAR DETAILS</td>
+            </tr>
+            <tr>
+                <th>MONTH</th>
+                <th>ENERGY <br>CHARGE</th>
+                <th>PF<br> Surcharge</th>
+                <th>PF Surcharge<br>(Upto Nov'17)</th>
+                <th>AIT</th>
+                <th>L. P. SURCHARGE</th>
+                <th>TOTAL (TAKA)</th>
+            </tr>
+
+            @php
+                $total_energy = 0;
+                $total_pf_surcharge = 0;
+                $total_pfc_charge = 0;
+                $total_ait = 0;
+                $total_lp_surcharge = 0;
+                $total_sum = 0;
+            @endphp
+
+            @foreach ($arrears as $item)
+            @php
+                $total_energy += $item['PRIN_ARR'];
+                $total_pf_surcharge     += $item['PFC_ARR1'];
+                $total_pfc_charge    += $item['PFC_ARR'];
+                $total_ait    += $item['VAT_ARR'];
+                $total_lp_surcharge    += $item['LPS_ARR'];
+                $total_sum    += $item['TOTAL_ARR'];
+            @endphp
+            <tr>
+                <td>{{ $item['AMONTH'] ?? 'N/A' }}</td>
+                <td class="align-right">{{ $item['PRIN_ARR'] }}</td>
+                <td class="align-right">{{ $item['PFC_ARR1'] }}</td>
+                <td class="align-right">{{ $item['PFC_ARR'] }}</td>
+                <td class="align-right">{{ $item['VAT_ARR'] }}</td>
+                <td class="align-right">{{ $item['LPS_ARR'] }}</td>
+                <td class="align-right">{{ $item['TOTAL_ARR'] }}</td>
+            </tr>
+            @endforeach
+            
+            {{-- <tr>
+                <td>CURR:LPS</td>
+                <td colspan="3">0</td>
+                <td class="align-right">0</td>
+                <td class="align-right">0</td>
+                <td class="align-right">0</td>
+            </tr> --}}
+            <tr>
+                <td class="align-right">TOTAL:</td>
+                <td colspan="3">{{$total_energy + $total_pf_surcharge + $total_pfc_charge}}</td>
+                <td class="align-right">{{$total_ait}}</td>
+                <td class="align-right">{{$total_lp_surcharge}}</td>
+                <td class="align-right">{{$total_sum}}</td>
             </tr>
         </table>
 
@@ -273,5 +428,19 @@
             <p class="note">{{ $messages->MESSAGE1 }}</p>
         @endif
     </div>
+
+    <!-- NEW: General Manager footer TABLE -->
+    <table class="gm-table">
+        <tr>
+            <td></td>
+            <td></td>
+            <td class="gm-center">
+                <span>{{ $mainBill->HEAD_OF_AUTHORITY ?? '' }}</span><br>
+                <span>{{ $mainBill->LOC_NAME ?? '' }}</span><br>
+                <span>{{ $mainBill->LOC_CONTACT ?? '' }}</span><br>
+                <span>E-mail: {{ $mainBill->EMAIL ?? '' }}</span>
+            </td>
+        </tr>
+    </table>
 </div>
 
