@@ -1,0 +1,290 @@
+NL-08014: Message 8014 not found; No message file for product=NETWORK, facility=NL	   []
+ NL-08015: Message 8015 not found; No message file for product=NETWORK, facility=NL
+  ORA-48165: user missing read, write, or exec permission on specified ADR Base directory []
+User inputted base directory is invalid [48187] [F:\app\User]
+
+
+
+***********************************************************************
+Fatal NI connect error 12170, connecting to:
+ (DESCRIPTION=(CONNECT_DATA=(SERVICE_NAME=)(CID=(PROGRAM=C:\xampp\php\php.exe)(HOST=DESKTOP-NLNH3AT)(USER=User)))(ADDRESS=(PROTOCOL=tcp)(HOST=192.168.10.168)(PORT=1521)))
+
+  VERSION INFORMATION:
+	TNS for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Windows NT TCP/IP NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+  Version 19.11.0.0.0
+  Time: 02-JUN-2025 20:17:14
+  Tracing not turned on.
+  Tns error struct:
+    ns main err code: 12535
+    TNS-12535: Message 12535 not found; No message file for product=NETWORK, facility=TNS
+    ns secondary err code: 12560
+    nt main err code: 505
+    TNS-00505: Message 505 not found; No message file for product=NETWORK, facility=TNS
+    nt secondary err code: 60
+    nt OS err code: 0
+
+
+***********************************************************************
+Fatal NI connect error 12170, connecting to:
+ (DESCRIPTION=(CONNECT_DATA=(SERVICE_NAME=)(CID=(PROGRAM=C:\xampp\php\php.exe)(HOST=DESKTOP-NLNH3AT)(USER=User)))(ADDRESS=(PROTOCOL=tcp)(HOST=192.168.10.168)(PORT=1521)))
+
+  VERSION INFORMATION:
+	TNS for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Windows NT TCP/IP NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+  Version 19.11.0.0.0
+  Time: 02-JUN-2025 20:26:58
+  Tracing not turned on.
+  Tns error struct:
+    ns main err code: 12535
+    TNS-12535: Message 12535 not found; No message file for product=NETWORK, facility=TNS
+    ns secondary err code: 12560
+    nt main err code: 505
+    TNS-00505: Message 505 not found; No message file for product=NETWORK, facility=TNS
+    nt secondary err code: 60
+    nt OS err code: 0
+
+
+***********************************************************************
+Fatal NI connect error 12170, connecting to:
+ (DESCRIPTION=(CONNECT_DATA=(SERVICE_NAME=)(CID=(PROGRAM=C:\xampp\php\php.exe)(HOST=DESKTOP-NLNH3AT)(USER=User)))(ADDRESS=(PROTOCOL=tcp)(HOST=192.168.10.168)(PORT=1521)))
+
+  VERSION INFORMATION:
+	TNS for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Windows NT TCP/IP NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+  Version 19.11.0.0.0
+  Time: 02-JUN-2025 20:27:38
+  Tracing not turned on.
+  Tns error struct:
+    ns main err code: 12535
+    TNS-12535: Message 12535 not found; No message file for product=NETWORK, facility=TNS
+    ns secondary err code: 12560
+    nt main err code: 505
+    TNS-00505: Message 505 not found; No message file for product=NETWORK, facility=TNS
+    nt secondary err code: 60
+    nt OS err code: 0
+
+
+***********************************************************************
+Fatal NI connect error 12170, connecting to:
+ (DESCRIPTION=(CONNECT_DATA=(SERVICE_NAME=)(CID=(PROGRAM=C:\xampp\php\php.exe)(HOST=DESKTOP-NLNH3AT)(USER=User)))(ADDRESS=(PROTOCOL=tcp)(HOST=192.168.10.168)(PORT=1521)))
+
+  VERSION INFORMATION:
+	TNS for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Windows NT TCP/IP NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+  Version 19.11.0.0.0
+  Time: 02-JUN-2025 20:29:39
+  Tracing not turned on.
+  Tns error struct:
+    ns main err code: 12535
+    TNS-12535: Message 12535 not found; No message file for product=NETWORK, facility=TNS
+    ns secondary err code: 12560
+    nt main err code: 505
+    TNS-00505: Message 505 not found; No message file for product=NETWORK, facility=TNS
+    nt secondary err code: 60
+    nt OS err code: 0
+
+
+***********************************************************************
+Fatal NI connect error 12170, connecting to:
+ (DESCRIPTION=(CONNECT_DATA=(SERVICE_NAME=)(CID=(PROGRAM=C:\xampp\php\php.exe)(HOST=DESKTOP-NLNH3AT)(USER=User)))(ADDRESS=(PROTOCOL=tcp)(HOST=192.168.10.168)(PORT=1521)))
+
+  VERSION INFORMATION:
+	TNS for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Windows NT TCP/IP NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+  Version 19.11.0.0.0
+  Time: 02-JUN-2025 20:36:56
+  Tracing not turned on.
+  Tns error struct:
+    ns main err code: 12535
+    TNS-12535: Message 12535 not found; No message file for product=NETWORK, facility=TNS
+    ns secondary err code: 12560
+    nt main err code: 505
+    TNS-00505: Message 505 not found; No message file for product=NETWORK, facility=TNS
+    nt secondary err code: 60
+    nt OS err code: 0
+
+
+***********************************************************************
+Fatal NI connect error 12170, connecting to:
+ (DESCRIPTION=(CONNECT_DATA=(SERVICE_NAME=)(CID=(PROGRAM=C:\xampp\php\php.exe)(HOST=DESKTOP-NLNH3AT)(USER=User)))(ADDRESS=(PROTOCOL=tcp)(HOST=192.168.10.168)(PORT=1521)))
+
+  VERSION INFORMATION:
+	TNS for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Windows NT TCP/IP NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+  Version 19.11.0.0.0
+  Time: 02-JUN-2025 20:39:49
+  Tracing not turned on.
+  Tns error struct:
+    ns main err code: 12535
+    TNS-12535: Message 12535 not found; No message file for product=NETWORK, facility=TNS
+    ns secondary err code: 12560
+    nt main err code: 505
+    TNS-00505: Message 505 not found; No message file for product=NETWORK, facility=TNS
+    nt secondary err code: 60
+    nt OS err code: 0
+
+
+***********************************************************************
+Fatal NI connect error 12170, connecting to:
+ (DESCRIPTION=(CONNECT_DATA=(SERVICE_NAME=)(CID=(PROGRAM=C:\xampp\php\php.exe)(HOST=DESKTOP-NLNH3AT)(USER=User)))(ADDRESS=(PROTOCOL=tcp)(HOST=192.168.10.168)(PORT=1521)))
+
+  VERSION INFORMATION:
+	TNS for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Windows NT TCP/IP NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+  Version 19.11.0.0.0
+  Time: 02-JUN-2025 20:41:52
+  Tracing not turned on.
+  Tns error struct:
+    ns main err code: 12535
+    TNS-12535: Message 12535 not found; No message file for product=NETWORK, facility=TNS
+    ns secondary err code: 12560
+    nt main err code: 505
+    TNS-00505: Message 505 not found; No message file for product=NETWORK, facility=TNS
+    nt secondary err code: 60
+    nt OS err code: 0
+
+
+***********************************************************************
+Fatal NI connect error 12170, connecting to:
+ (DESCRIPTION=(CONNECT_DATA=(SERVICE_NAME=)(CID=(PROGRAM=C:\xampp\php\php.exe)(HOST=DESKTOP-NLNH3AT)(USER=User)))(ADDRESS=(PROTOCOL=tcp)(HOST=192.168.10.168)(PORT=1521)))
+
+  VERSION INFORMATION:
+	TNS for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Windows NT TCP/IP NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+  Version 19.11.0.0.0
+  Time: 02-JUN-2025 20:45:55
+  Tracing not turned on.
+  Tns error struct:
+    ns main err code: 12535
+    TNS-12535: Message 12535 not found; No message file for product=NETWORK, facility=TNS
+    ns secondary err code: 12560
+    nt main err code: 505
+    TNS-00505: Message 505 not found; No message file for product=NETWORK, facility=TNS
+    nt secondary err code: 60
+    nt OS err code: 0
+
+
+***********************************************************************
+Fatal NI connect error 12170, connecting to:
+ (DESCRIPTION=(CONNECT_DATA=(SERVICE_NAME=)(CID=(PROGRAM=C:\xampp\php\php.exe)(HOST=DESKTOP-NLNH3AT)(USER=User)))(ADDRESS=(PROTOCOL=tcp)(HOST=192.168.10.168)(PORT=1521)))
+
+  VERSION INFORMATION:
+	TNS for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Windows NT TCP/IP NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+  Version 19.11.0.0.0
+  Time: 02-JUN-2025 20:48:02
+  Tracing not turned on.
+  Tns error struct:
+    ns main err code: 12535
+    TNS-12535: Message 12535 not found; No message file for product=NETWORK, facility=TNS
+    ns secondary err code: 12560
+    nt main err code: 505
+    TNS-00505: Message 505 not found; No message file for product=NETWORK, facility=TNS
+    nt secondary err code: 60
+    nt OS err code: 0
+
+
+***********************************************************************
+Fatal NI connect error 12560, connecting to:
+ (DESCRIPTION=(ADDRESS=(PROTOCOL=BEQ)(PROGRAM=oracle)(ARGV0=oracleORCL)(ARGS='(DESCRIPTION=(LOCAL=YES)(ADDRESS=(PROTOCOL=beq)))'))(CONNECT_DATA=(SID=ORCL)(CID=(PROGRAM=C:\xampp\php\php.exe)(HOST=DESKTOP-NLNH3AT)(USER=User))))
+
+  VERSION INFORMATION:
+	TNS for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Oracle Bequeath NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Windows NT TCP/IP NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+  Version 19.11.0.0.0
+  Time: 02-JUN-2025 20:52:06
+  Tracing not turned on.
+  Tns error struct:
+    ns main err code: 12560
+    TNS-12560: Message 12560 not found; No message file for product=NETWORK, facility=TNS
+    ns secondary err code: 0
+    nt main err code: 530
+    TNS-00530: Message 530 not found; No message file for product=NETWORK, facility=TNS
+    nt secondary err code: 193
+    nt OS err code: 0
+
+
+***********************************************************************
+Fatal NI connect error 12560, connecting to:
+ (DESCRIPTION=(ADDRESS=(PROTOCOL=BEQ)(PROGRAM=oracle)(ARGV0=oracleORCL)(ARGS='(DESCRIPTION=(LOCAL=YES)(ADDRESS=(PROTOCOL=beq)))'))(CONNECT_DATA=(SID=ORCL)(CID=(PROGRAM=C:\xampp\php\php.exe)(HOST=DESKTOP-NLNH3AT)(USER=User))))
+
+  VERSION INFORMATION:
+	TNS for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Oracle Bequeath NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Windows NT TCP/IP NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+  Version 19.11.0.0.0
+  Time: 02-JUN-2025 20:52:16
+  Tracing not turned on.
+  Tns error struct:
+    ns main err code: 12560
+    TNS-12560: Message 12560 not found; No message file for product=NETWORK, facility=TNS
+    ns secondary err code: 0
+    nt main err code: 530
+    TNS-00530: Message 530 not found; No message file for product=NETWORK, facility=TNS
+    nt secondary err code: 193
+    nt OS err code: 0
+
+
+***********************************************************************
+Fatal NI connect error 12560, connecting to:
+ (DESCRIPTION=(ADDRESS=(PROTOCOL=BEQ)(PROGRAM=oracle)(ARGV0=oracleORCL)(ARGS='(DESCRIPTION=(LOCAL=YES)(ADDRESS=(PROTOCOL=beq)))'))(CONNECT_DATA=(SID=ORCL)(CID=(PROGRAM=C:\xampp\php\php.exe)(HOST=DESKTOP-NLNH3AT)(USER=User))))
+
+  VERSION INFORMATION:
+	TNS for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Oracle Bequeath NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Windows NT TCP/IP NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+  Version 19.11.0.0.0
+  Time: 02-JUN-2025 20:54:41
+  Tracing not turned on.
+  Tns error struct:
+    ns main err code: 12560
+    TNS-12560: Message 12560 not found; No message file for product=NETWORK, facility=TNS
+    ns secondary err code: 0
+    nt main err code: 530
+    TNS-00530: Message 530 not found; No message file for product=NETWORK, facility=TNS
+    nt secondary err code: 193
+    nt OS err code: 0
+
+
+***********************************************************************
+Fatal NI connect error 12560, connecting to:
+ (DESCRIPTION=(ADDRESS=(PROTOCOL=BEQ)(PROGRAM=oracle)(ARGV0=oracleORCL)(ARGS='(DESCRIPTION=(LOCAL=YES)(ADDRESS=(PROTOCOL=beq)))'))(CONNECT_DATA=(SID=ORCL)(CID=(PROGRAM=C:\xampp\php\php.exe)(HOST=DESKTOP-NLNH3AT)(USER=User))))
+
+  VERSION INFORMATION:
+	TNS for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Oracle Bequeath NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Windows NT TCP/IP NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+  Version 19.11.0.0.0
+  Time: 02-JUN-2025 20:55:04
+  Tracing not turned on.
+  Tns error struct:
+    ns main err code: 12560
+    TNS-12560: Message 12560 not found; No message file for product=NETWORK, facility=TNS
+    ns secondary err code: 0
+    nt main err code: 530
+    TNS-00530: Message 530 not found; No message file for product=NETWORK, facility=TNS
+    nt secondary err code: 193
+    nt OS err code: 0
+
+
+***********************************************************************
+Fatal NI connect error 12560, connecting to:
+ (DESCRIPTION=(ADDRESS=(PROTOCOL=BEQ)(PROGRAM=oracle)(ARGV0=oracleORCL)(ARGS='(DESCRIPTION=(LOCAL=YES)(ADDRESS=(PROTOCOL=beq)))'))(CONNECT_DATA=(SID=ORCL)(CID=(PROGRAM=C:\xampp\php\php.exe)(HOST=DESKTOP-NLNH3AT)(USER=User))))
+
+  VERSION INFORMATION:
+	TNS for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Oracle Bequeath NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+	Windows NT TCP/IP NT Protocol Adapter for 64-bit Windows: Version 19.0.0.0.0 - Production
+  Version 19.11.0.0.0
+  Time: 02-JUN-2025 20:56:06
+  Tracing not turned on.
+  Tns error struct:
+    ns main err code: 12560
+    TNS-12560: Message 12560 not found; No message file for product=NETWORK, facility=TNS
+    ns secondary err code: 0
+    nt main err code: 530
+    TNS-00530: Message 530 not found; No message file for product=NETWORK, facility=TNS
+    nt secondary err code: 193
+    nt OS err code: 0
